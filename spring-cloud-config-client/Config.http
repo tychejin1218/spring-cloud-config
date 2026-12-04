@@ -1,6 +1,10 @@
-### 정적인 Config 조회
+### 정적인 Config 조회 - 시작 시점에 읽은 값
 GET http://localhost:9092/static/config
 
 
-### 동적인 Config 조회
+### 동적인 Config 조회 - refresh 후 다시 읽은 값
 GET http://localhost:9092/dynamic/config
+
+
+### Config 갱신 - Config Server에서 설정을 다시 읽음
+POST http://localhost:9092/actuator/refresh
